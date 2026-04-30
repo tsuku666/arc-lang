@@ -1,0 +1,15 @@
+[project]
+name = "arc-lang"
+version = "0.1.0"
+description = "Arc programming language: strict static typing with a bytecode VM."
+requires-python = ">=3.11"
+readme = "README.md"
+authors = [{ name = "Arc" }]
+license = { text = "MIT" }
+
+[project.scripts]
+arc = "arc.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
